@@ -95,3 +95,16 @@ The tradeoff for this is that there are additional steps for the user to group t
 
 The primary device target is phone at comfortable, with desktop at compact being the secondary. In terms of system decisions, I did some extensions of existing components. The button to open the dialog, the checkbox to show the button, and the input field to add a name are all existing components within Rail. The dialog also exists, used when ordering an item. When creating the dialog, I did detach the instance to include the select component within the layout.
 
+# Week 5
+**AI Entry**
+
+Which tool: First Bolt, did not work. Then used Claude
+
+What For: Creating a self-contained index.html file for the build
+
+What I Kept: The HTML file it created of the build, based on my design and my revisions
+
+**Entries where I changed what the tool produced**
+- The tool did not update the available items in the Dialog when updating the quantity of items in the initial page.
+- There was not an error state when no name or no items were selected. I asked it to add those.
+- The Select was single selection. I needed multi-selection. My first thought was a Multiselect, but that was in turn a new component, so the tool pivoted to a list of Checkboxes.
