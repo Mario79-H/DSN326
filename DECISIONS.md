@@ -108,3 +108,7 @@ What I Kept: The HTML file it created of the build, based on my design and my re
 - The tool did not update the available items in the Dialog when updating the quantity of items in the initial page.
 - There was not an error state when no name or no items were selected. I asked it to add those.
 - The Select was single selection. I needed multi-selection. My first thought was a Multiselect, but that was in turn a new component, so the tool pivoted to a list of Checkboxes.
+
+**Rail 1.0.1 patch**
+
+Did not see an announcement post with the one line change
